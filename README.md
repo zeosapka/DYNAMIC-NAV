@@ -137,8 +137,11 @@ Detaylı deneysel özet için [`docs/Deneysel_Sonuclar.md`](docs/Deneysel_Sonucl
 - **Teslim Tarihi:** 24 Kasım 2026
 - **Görev Dağılımı ve Onaylar:** [`docs/Ekip_Katki_Tablosu.md`](docs/Ekip_Katki_Tablosu.md) | [`docs/AI_Kullanim_Beyani.md`](docs/AI_Kullanim_Beyani.md)
 
-## 14. Proje Deposu (GitHub Repository)
+## 14. Proje Deposu (GitHub Repository) ve Google Drive
 
 - **GitHub Deposu:** [https://github.com/zeosapka/DYNAMIC-NAV](https://github.com/zeosapka/DYNAMIC-NAV)
+- **Google Drive (`23010104069@subu.edu.tr`):** [https://drive.google.com/file/d/1fxBMfQqez8dl13uBkaQGjGC2hsjfXnuM/view?usp=sharing](https://drive.google.com/file/d/1fxBMfQqez8dl13uBkaQGjGC2hsjfXnuM/view?usp=sharing) (`DYNAMIC-NAV-main_AhmetG_ErenC._ArdaB.zip`, 54.99 MB — tüm kaynak kodlar, testler, videolar ve deney verileri)
 
 Projenin tüm kaynak kodlarına, geliştirme geçmişine, dokümantasyonuna ve güncel sürümüne bu GitHub deposu üzerinden erişilebilir.
+
+> **Teslim Arşivi Notu (10 MB Sınırı):** Yükleme boyutu sınırına uyum sağlamak amacıyla 10 MB altındaki teslim ZIP paketinde tüm asıl kaynak kodlar (`config.py`, `main.py`, `simulation/`, `algorithms/`, `interface/`, `analysis/`), `206` test, örnek JSON senaryosu, tüm nihai PDF raporlar, deneysel sonuç dosyaları ve 720p çözünürlükte sıkıştırılmış `docs/Demo_Video.mp4` korunmuştur. Sıkıştırılmamış 1080p demo videosu, ham ses kaydı (`phase725_turkish_narration.wav`) ve tarihsel arşiv sürümleri dâhil her şeyin tam sürümü için yukarıdaki GitHub deposuna gidiniz.

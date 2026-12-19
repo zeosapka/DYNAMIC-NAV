@@ -33,8 +33,9 @@
 
 ---
 
-## 3. GitHub Deposu ve Teslim Paketi Erişimi
+## 3. GitHub Deposu, Google Drive ve Teslim Paketi Erişimi
 
 - **GitHub Deposu:** [https://github.com/zeosapka/DYNAMIC-NAV](https://github.com/zeosapka/DYNAMIC-NAV)
+- **Google Drive (`23010104069@subu.edu.tr`):** [https://drive.google.com/file/d/1fxBMfQqez8dl13uBkaQGjGC2hsjfXnuM/view?usp=sharing](https://drive.google.com/file/d/1fxBMfQqez8dl13uBkaQGjGC2hsjfXnuM/view?usp=sharing) (`DYNAMIC-NAV-main_AhmetG_ErenC._ArdaB.zip`, 54.99 MB)
 
 Teslim edilen `DYNAMIC-NAV_delivery.zip` arşivi ile yukarıdaki GitHub deposu birbirini tamamlayan iki erişim noktasıdır: ZIP paketi çevrimdışı inceleme ve arşivleme için tam teslim içeriğini sunarken, GitHub deposu kaynak kodlara, geliştirme geçmişine, dokümantasyona ve güncel sürüme çevrimiçi erişim sağlar.
